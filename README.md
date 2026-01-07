@@ -42,4 +42,4 @@ Esta aplicación web permite gestionar las citas diarias de la clínica dental D
 
 ## Autor
 
-[Tu Nombre]
+Dani Manteca
